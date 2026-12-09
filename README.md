@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Black+Ops+One&size=22&pause=1000&color=D1083FFF&center=true&vCenter=true&width=480&lines=Oi,+Mundo!;Sou+Dev.+Front-End+Freelancer!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Black+Ops+One&size=22&pause=1000&color=D1083FFF&center=true&vCenter=true&width=480&lines=Oi,+Mundo!;Sou+Dev.+Front-End!)](https://git.io/typing-svg)
 
 </div>
 
@@ -10,7 +10,7 @@
 
 </div>
 
-Desenvolvedor front-end freelancer, focado em transformar ideias em interfaces rápidas, modernas e com boa usabilidade. Trabalho na construção de sites e aplicações web que priorizam experiência do usuário, aplicando boas práticas de mercado para entregar projetos escaláveis, responsivos e visualmente cuidados.
+Desenvolvedor front-end, focado em transformar ideias em interfaces rápidas, modernas e com boa usabilidade. Trabalho na construção de sites e aplicações web que priorizam experiência do usuário, aplicando boas práticas de mercado para entregar projetos escaláveis, responsivos e visualmente cuidados.
 
 <div align="center">
 
@@ -18,7 +18,7 @@ Desenvolvedor front-end freelancer, focado em transformar ideias em interfaces r
 
 </div>
 
-Trabalho com um stack focado em performance, tipagem segura e usabilidade: **React**, **TypeScript**, **Tailwind CSS** e **Next.js**, garantindo projetos otimizados, acessíveis e prontos para escalar.
+Trabalho com um stack focado em performance, tipagem segura e usabilidade: **React**, **TypeScript** e **Tailwind CSS**, garantindo projetos otimizados, acessíveis e prontos para escalar.
 
 ## Serviços
 
@@ -31,7 +31,7 @@ Trabalho com um stack focado em performance, tipagem segura e usabilidade: **Rea
 
 ## Tecnologias
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwindcss,nextjs)](https://skillicons.dev) 
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,typescript,react,tailwindcss)](https://skillicons.dev) 
 
 </div>
 
